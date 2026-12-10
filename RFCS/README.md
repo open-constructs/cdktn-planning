@@ -48,8 +48,9 @@ mixin-vs-aspect model. Code/architecture audit (no binary sweep).
 
 [`20-toolkit-lib/`](20-toolkit-lib/) — the number 20 is a placeholder chosen to
 avoid collisions with RFCs in open pull requests. Proposes `@cdktn/toolkit-lib`,
-a cloud-independent programmatic toolkit (synth, plan, deploy, destroy over many
-stacks) with extension points for cloud packages. Code/architecture proposal
-(no binary sweep).
+a cloud-independent programmatic toolkit over `@cdktn/cli-core`: a shared
+terraform/tofu engine with saved-plan apply, an IoHost with plan-JSON approval,
+and a documented library surface; further extension points only with named
+consumers. Code/architecture proposal (no binary sweep).
 
 - [ ] Proposal ([`20-toolkit-lib/PROPOSAL.md`](20-toolkit-lib/PROPOSAL.md)) — draft
