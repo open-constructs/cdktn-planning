@@ -43,3 +43,14 @@ Adoption audit for the `constructs` 10.6 Mixins primitive (`IMixin` +
 mixin-vs-aspect model. Code/architecture audit (no binary sweep).
 
 - [ ] Proposal ([`05-mixins/PROPOSAL.md`](05-mixins/PROPOSAL.md)) — proposed; ship `PreventDestroy` core mixin + Mixins concept doc pending
+
+## Toolkit Library
+
+[`20-toolkit-lib/`](20-toolkit-lib/) — the number 20 is a placeholder chosen to
+avoid collisions with RFCs in open pull requests. Proposes `@cdktn/toolkit-lib`,
+a cloud-independent programmatic toolkit over `@cdktn/cli-core`: a shared
+terraform/tofu engine with saved-plan apply, an IoHost with plan-JSON approval,
+and a documented library surface; further extension points only with named
+consumers. Code/architecture proposal (no binary sweep).
+
+- [ ] Proposal ([`20-toolkit-lib/PROPOSAL.md`](20-toolkit-lib/PROPOSAL.md)) — draft
